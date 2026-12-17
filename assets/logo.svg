@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1132">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset=".6" stop-color="#7c3aed"/><stop offset="1" stop-color="#4c1d95"/></linearGradient>
+<radialGradient id="heat" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f43f5e"/><stop offset="1" stop-color="#f43f5e" stop-opacity="0"/></radialGradient></defs>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="#160a2e"/>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke="url(#g)" stroke-width="4"/>
+<g fill="url(#g)">
+<circle cx="120" cy="52" r="17"/>
+<path d="M92 76 Q120 66 148 76 L144 150 Q120 160 96 150 Z"/>
+</g>
+<g fill="none" stroke="url(#g)" stroke-linecap="round">
+<path d="M95 82 Q76 118 74 150" stroke-width="15"/>
+<path d="M145 82 Q164 118 166 150" stroke-width="15"/>
+<path d="M107 156 Q104 184 105 202" stroke-width="17"/>
+<path d="M133 156 Q136 184 135 202" stroke-width="17"/>
+</g>
+<circle cx="120" cy="132" r="26" fill="url(#heat)"/>
+<circle cx="120" cy="132" r="8" fill="#fb7185" stroke="#ffffff" stroke-width="2"/>
+<circle cx="94" cy="84" r="6" fill="#e879f9" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="146" cy="84" r="6" fill="#e879f9" stroke="#ffffff" stroke-width="1.6"/>
+<circle cx="120" cy="72" r="5" fill="#c4b5fd" stroke="#ffffff" stroke-width="1.6"/>
+<text x="120" y="228" text-anchor="middle" font-family="monospace" font-size="19" font-weight="700" fill="#f3e8ff">ARA 1132</text>
+</svg>
